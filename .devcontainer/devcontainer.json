@@ -1,19 +1,21 @@
 {
-  "name": "Windows 11 Pro",
+  "name": "Windows",
+  "dockerComposeFile": "../compose.yml",
   "service": "windows",
+  "workspaceFolder": "/workspace",
   "containerEnv": {
-    "VERSION": "11"
+    "VERSION": "tiny11",
+    "RAM_SIZE": "4G",
+    "CPU_CORES": "2",
+    "DISK_SIZE": "40G"
   },
-  "forwardPorts": [8006],
+  "forwardPorts": [
+    8006
+  ],
   "portsAttributes": {
     "8006": {
-      "label": "Web",
-      "onAutoForward": "notify"
+      "label": "Windows Desktop",
+      "onAutoForward": "openPreview"
     }
-  },
-  "otherPortsAttributes": {
-    "onAutoForward": "ignore"
-  },
-  "dockerComposeFile": "codespaces.yml",
-  "initializeCommand": "docker system prune --all --force"
+  }
 }
