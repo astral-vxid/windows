@@ -2,7 +2,6 @@
   "name": "Windows",
   "dockerComposeFile": "../compose.yml",
   "service": "windows",
-  "workspaceFolder": "/workspace",
   "containerEnv": {
     "VERSION": "tiny11",
     "RAM_SIZE": "4G",
